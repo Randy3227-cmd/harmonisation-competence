@@ -1,0 +1,29 @@
+:root {
+    /* Couleurs principales */
+    --bs-primary: #222E76;
+    --bs-primary-rgb: 34, 46, 118;
+
+    --bs-success: #76B729;
+    --bs-success-rgb: 118, 183, 41;
+}
+
+/* Boutons bleus */
+.btn-primary {
+    --bs-btn-bg: #222E76;
+    --bs-btn-border-color: #222E76;
+    --bs-btn-hover-bg: #19215a;
+    --bs-btn-hover-border-color: #19215a;
+}
+
+/* Boutons avec contour bleu */
+.btn-outline-primary {
+    --bs-btn-color: #222E76;
+    --bs-btn-border-color: #222E76;
+    --bs-btn-hover-bg: #222E76;
+    --bs-btn-hover-border-color: #222E76;
+}
+
+/* Badges verts */
+.text-bg-success {
+    background-color: #76B729 !important;
+}
