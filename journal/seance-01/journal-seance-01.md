@@ -8,7 +8,7 @@
 | **Durée réelle**         | 4h30                                                                                                                  |
 | **Dépôt public**         | [GitHub - Randy3227-cmd/harmonisation-competence · GitHub](https://github.com/Randy3227-cmd/harmonisation-competence) |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md`                                                                              |
-| **Dernier commit**       | sceance 1                                                                                                             |
+| **Dernier commit**       | 21 déc 16:30 - Seance 01                                                                                              |
 
 ---
 
