@@ -5,10 +5,10 @@
 | **Numéro ETU**           | 3227                                                                                                                  |
 | **Nom et prénom**        | Robinson Solomampionona Randy                                                                                         |
 | **Date**                 | 21 Décembre 2026                                                                                                      |
-| **Durée réelle**         |                                                                                                                       |
+| **Durée réelle**         | 4h30                                                                                                                  |
 | **Dépôt public**         | [GitHub - Randy3227-cmd/harmonisation-competence · GitHub](https://github.com/Randy3227-cmd/harmonisation-competence) |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md`                                                                              |
-| **Dernier commit**       |                                                                                                                       |
+| **Dernier commit**       | sceance 1                                                                                                             |
 
 ---
 
@@ -22,7 +22,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 | Formulaire HTML                   | ☐   | ☐   | ☒   | ☐   |
 | CSS (sélecteurs, boîte, priorité) | ☐   | ☒   | ☐   | ☐   |
 | Grille Bootstrap                  | ☒   | ☐   | ☐   | ☐   |
-| Tests responsive                  | ☒   | ☐   | ☐   | ☐   |
+| Tests responsive                  | ☐   | ☒   | ☐   | ☐   |
 
 ---
 
@@ -30,14 +30,14 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 Une ligne par étape, remplie pendant le travail.
 
-| Heure | Partie | Actions réalisées       | Difficulté rencontrée                 | Solution trouvée                 |
-| ----- | ------ | ----------------------- | ------------------------------------- | -------------------------------- |
-| 11:05 | 1      | remplissage des trous   | validator.w3.org n'est pas disponible | utilisation de validator.unl.edu |
-| 11:26 | 2      | remplissage des trous   | aucune                                | -                                |
-| 11:40 | 3      | habiller avec bootstrap | oubli du notion bootstrap             | réapprentissage                  |
-|       | 4      |                         |                                       |                                  |
-|       | 5      |                         |                                       |                                  |
-|       | 6      |                         |                                       |                                  |
+| Heure | Partie | Actions réalisées              | Difficulté rencontrée                                                            | Solution trouvée                            |
+| ----- | ------ | ------------------------------ | -------------------------------------------------------------------------------- | ------------------------------------------- |
+| 11:05 | 1      | remplissage des trous          | validator.w3.org n'est pas disponible                                            | utilisation de validator.unl.edu            |
+| 11:26 | 2      | remplissage des trous          | aucune                                                                           | -                                           |
+| 11:40 | 3      | habiller avec bootstrap        | oubli du notion bootstrap                                                        | réapprentissage                             |
+| 14:00 | 4      | responsivité                   | aucune                                                                           | -                                           |
+| 14:50 | 5      | from scratch de la page detail | détail sans bordure                                                              | utilisation de card pour ajouter la bordure |
+| 15:14 | 6      | thème claire <-> theme sombre  | quand je suis en mode sombre et que je change de page, ça devient un thème clair | utilisation de localstorage                 |
 
 ### Questions posées par le TP
 
@@ -53,7 +53,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : la navigation se replie à 992px, la classe est navbar-expand-lg
 
 ---
 
@@ -245,20 +245,142 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 | `py-3`        | Ajoute un espace intérieur vertical de 16 px en haut et en bas.  |
 | `small`       | Réduit légèrement la taille du texte.                            |
 
+###  Échange n°9
+
+- **Partie / niveau** : 3/2
+
+- **Essai seul avant le prompt** : 
+
+- **Prompt envoyé** : comment faire pour qu'il y a un bordure qui renferme le detail de l'element avec le boutton emprunter?
+
+  <!DOCTYPE html>
+
+  <html lang="en">
+
+  <body>
+      <header>
+          <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+              <div class="container">
+
+  ```html
+   <main>
+  
+          <h2 class="text-center mb-3">Navigation</h2>
+          <a href="liste.html" class="text-muted">← Retour à la liste</a>
+          <div>
+              <div class="d-flex justify-content-center">
+                  <div class="row">
+                      <div class="col-md-4 mb-3">
+                          <p>VP-001</p>
+                      </div>
+  
+                      <div class="col-md-4 mb-3">
+                          <p>Vidéoprojecteur</p>
+                      </div>
+  
+                      <div class="col-md-4 mb-3">
+                          <p class="badge text-bg-success">Disponible</p>
+                      </div>
+  
+                      <div class="col-md-4 mb-3">
+                          <p>Salle B-12</p>
+                      </div>
+  
+                      <div class="col-md-4 mb-3">
+                          <p>acheté en 2023</p>
+                      </div>
+  
+                  </div>
+              </div>
+              <div class="d-flex justify-content-center">
+                  <a href="formulaire.html" class="btn btn-outline-primary">Emprunter</a>
+              </div>
+          </div>
+          <div>
+              <h3 class="text-center mb-3">Historique des prets</h3>
+              <div class="d-flex justify-content-center">
+                  <ul class="row">
+                      <li class="col-md-6 mb-3">Rakoto · 12/11 → 14/11</li>
+                      <li class="col-md-6 mb-3">Rasoa · 03/11 → 05/11 </li>
+                  </ul>
+              </div>
+          </div>
+  
+      </main>
+  
+  ```
+
+  </body>
+
+  </html>
+
+- **Réponse retenue** :  Tu peux utiliser le composant card
+
+- **Réponse rejetée ou modifiée** :
+
+- **Vérification effectuée** :
+
+- **Apprentissage** : utilisation du composant card pour créer une cadre avec bordure
+
+###   Échange n°10
+
+- **Partie / niveau** : 3/2
+
+- **Essai seul avant le prompt** : 
+
+- **Prompt envoyé** : dans un tableau comment faire des Lignes rayées, survol, état affiché en pastille de couleur (vert, orange, rouge)
+
+- **Réponse retenue** :  Avec Bootstrap 5, tu peux obtenir tout cela très facilement grâce aux classes `table-striped`, `table-hover` et `badge`.
+
+- **Réponse rejetée ou modifiée** :
+
+- **Vérification effectuée** :
+
+- **Apprentissage** : table table-striped pour les lignes rayées, table-hover pour le survol, utilisation du composant badge pour les couleurs ( ex : badge text-bg-danger pour la badge couleur rouge)
+
 ## 4. Erreurs et corrections
 
 | Symptôme ou message | Cause trouvée | Correction | Comment l'éviter |
-| ------------------- | ------------- | ---------- | ---------------- |
+| ------------------- | ------------- |:----------:| ---------------- |
 |                     |               |            |                  |
 
 ---
 
 ## 5. Défi de niveau 3 (si réalisé)
 
-- **Défi choisi** (A, B, C ou D) :
-- **Démarche suivie** :
-- **Résultat** (captures dans `journal/seance-01/captures/`) :
-- **Limites constatées** :
+1. **Défi choisi** (A, B, C ou D) : A
+
+2. **Démarche suivie** : modification de la balise html en ajoutant data-bs-theme="dark"
+
+   rajout d'un boutton pour changer le thème, et ajouter du javascript pour l'évènement de changement de thème
+
+   <script>
+   
+   const btn = document.getElementById("themeToggle");
+   
+     
+   
+   btn.addEventListener("click", function () {
+   
+   const html = document.documentElement;
+   
+   const theme = html.getAttribute("data-bs-theme");
+   
+     
+   
+   html.setAttribute("data-bs-theme", theme === "light" ? "dark" : "light");
+   
+     
+   
+   btn.textContent = theme === "light" ? "☀️ Mode clair" : "🌙 Mode sombre";
+   
+   });
+   
+   </script>
+
+3. **Résultat** (captures dans `journal/seance-01/captures/`) :
+
+4. **Limites constatées** : quand je suis en mode sombre et que je change de page, ça devient un thème clair
 
 Pour le défi C (Tailwind), complétez la comparaison :
 
@@ -275,17 +397,17 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 **1. Quatre balises sémantiques de structure et leur rôle**
 
-> header
+> header : défini l'en tete d'une page
 >
-> nav
+> nav : défini le menu 
 >
-> footer
+> footer : défini le pied du page
 >
-> h2
+> h2 : sous titre du page
 
 **2. Pourquoi associer `label` et champ avec `for` et `id` ?**
 
-> 
+> faciliter l'utilisation du formulaire
 
 **3. Effet de `col-md-6` à 500 px, puis à 900 px**
 
@@ -295,41 +417,43 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 > 
 
-**5. Priorité entre `styl.css` et Bootstrap pour une même propriété**
+**5. Priorité entre `style.css` et Bootstrap pour une même propriété**
 
 > 
 
 **6. Intérêt et coût d'un framework CSS**
 
-> 
+> utilisation d'un css existant sans créer un nouveau afin de réduire le temps de developpement
+>
+> code structuré et conventionnel
 
 ---
 
 ## 7. Bilan
 
-- **Une notion maintenant claire** :
-- **Une notion encore floue** :
-- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :
-- **Part du travail assistée par l'IA** (estimation en %) :
-- **Question à poser en début de séance 2** :
+- **Une notion maintenant claire** : Bootstrap
+- **Une notion encore floue** : col-md-6 / col-md-4 , ....
+- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) : 
+- **Part du travail assistée par l'IA** (estimation en %) : 70%
+- **Question à poser en début de séance 2** :  Effet de `col-md-6` à 500 px, puis à 900 px
 
 ### Niveau perçu après la séance
 
 | Compétence                        | 1   | 2   | 3   | 4   |
 | --------------------------------- | --- | --- | --- | --- |
-| Structure d'une page HTML         | ☐   | ☐   | ☐   | ☐   |
-| Formulaire HTML                   | ☐   | ☐   | ☐   | ☐   |
-| CSS (sélecteurs, boîte, priorité) | ☐   | ☐   | ☐   | ☐   |
-| Grille Bootstrap                  | ☐   | ☐   | ☐   | ☐   |
-| Tests responsive                  | ☐   | ☐   | ☐   | ☐   |
+| Structure d'une page HTML         | ☐   | ☐   | ☐   | ☒   |
+| Formulaire HTML                   | ☐   | ☐   | ☐   | ☒   |
+| CSS (sélecteurs, boîte, priorité) | ☐   | ☐   | ☒   | ☐   |
+| Grille Bootstrap                  | ☐   | ☐   | ☒   | ☐   |
+| Tests responsive                  | ☐   | ☐   | ☐   | ☒   |
 
 ---
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Pages validées sans erreur
-- [ ] Numéro ETU renseigné en tête de journal
-- [ ] Journal placé dans `journal/seance-01/` du dépôt public
-- [ ] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
-- [ ] Sources placées dans `seance-01/`, commits poussés
-- [ ] Tag `seance-01` créé et poussé
+- [x] Pages validées sans erreur
+- [x] Numéro ETU renseigné en tête de journal
+- [x] Journal placé dans `journal/seance-01/` du dépôt public
+- [x] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`
+- [x] Sources placées dans `seance-01/`, commits poussés
+- [x] Tag `seance-01` créé et poussé
