@@ -1,14 +1,14 @@
 # Journal de la séance 1 : HTML, CSS et Bootstrap
 
-| | |
-|---|---|
-| **Numéro ETU** | |
-| **Nom et prénom** | |
-| **Date** | |
-| **Durée réelle** | |
-| **Dépôt public** | |
-| **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** | |
+|                          |                                                                                                                       |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------- |
+| **Numéro ETU**           | 3227                                                                                                                  |
+| **Nom et prénom**        | Robinson Solomampionona Randy                                                                                         |
+| **Date**                 | 21 Décembre 2026                                                                                                      |
+| **Durée réelle**         |                                                                                                                       |
+| **Dépôt public**         | [GitHub - Randy3227-cmd/harmonisation-competence · GitHub](https://github.com/Randy3227-cmd/harmonisation-competence) |
+| **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md`                                                                              |
+| **Dernier commit**       |                                                                                                                       |
 
 ---
 
@@ -16,13 +16,13 @@
 
 Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (je pourrais l'enseigner).
 
-| Compétence | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Compétence                        | 1   | 2   | 3   | 4   |
+| --------------------------------- | --- | --- | --- | --- |
+| Structure d'une page HTML         | ☐   | ☐   | ☒   | ☐   |
+| Formulaire HTML                   | ☐   | ☐   | ☒   | ☐   |
+| CSS (sélecteurs, boîte, priorité) | ☐   | ☒   | ☐   | ☐   |
+| Grille Bootstrap                  | ☒   | ☐   | ☐   | ☐   |
+| Tests responsive                  | ☒   | ☐   | ☐   | ☐   |
 
 ---
 
@@ -31,13 +31,13 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
-|---|---|---|---|---|
-| | 1 | | | |
-| | 2 | | | |
-| | 3 | | | |
-| | 4 | | | |
-| | 5 | | | |
-| | 6 | | | |
+| ----- | ------ | ----------------- | --------------------- | ---------------- |
+|       | 1      |                   |                       |                  |
+|       | 2      |                   |                       |                  |
+|       | 3      |                   |                       |                  |
+|       | 4      |                   |                       |                  |
+|       | 5      |                   |                       |                  |
+|       | 6      |                   |                       |                  |
 
 ### Questions posées par le TP
 
@@ -86,8 +86,8 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 ## 4. Erreurs et corrections
 
 | Symptôme ou message | Cause trouvée | Correction | Comment l'éviter |
-|---|---|---|---|
-| | | | |
+| ------------------- | ------------- | ---------- | ---------------- |
+|                     |               |            |                  |
 
 ---
 
@@ -100,12 +100,12 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 Pour le défi C (Tailwind), complétez la comparaison :
 
-| Critère | Bootstrap | Tailwind |
-|---|---|---|
-| Nombre de classes sur la page liste | | |
-| Lisibilité du HTML | | |
-| Rapidité pour obtenir un premier résultat | | |
-| Liberté de personnalisation | | |
+| Critère                                   | Bootstrap | Tailwind |
+| ----------------------------------------- | --------- | -------- |
+| Nombre de classes sur la page liste       |           |          |
+| Lisibilité du HTML                        |           |          |
+| Rapidité pour obtenir un premier résultat |           |          |
+| Liberté de personnalisation               |           |          |
 
 ---
 
@@ -147,13 +147,13 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 ### Niveau perçu après la séance
 
-| Compétence | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Compétence                        | 1   | 2   | 3   | 4   |
+| --------------------------------- | --- | --- | --- | --- |
+| Structure d'une page HTML         | ☐   | ☐   | ☐   | ☐   |
+| Formulaire HTML                   | ☐   | ☐   | ☐   | ☐   |
+| CSS (sélecteurs, boîte, priorité) | ☐   | ☐   | ☐   | ☐   |
+| Grille Bootstrap                  | ☐   | ☐   | ☐   | ☐   |
+| Tests responsive                  | ☐   | ☐   | ☐   | ☐   |
 
 ---
 
